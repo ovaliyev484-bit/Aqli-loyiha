@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Teacher_texno - Emulator Setup Guide</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #0a0f1e 0%, #1a1a2e 50%, #16213e 100%);
+            color: #e0e0e0;
+            padding: 20px;
+            min-height: 100vh;
+        }
+        .container { max-width: 1000px; margin: 0 auto; }
+        h1 { color: #00ffff; margin-bottom: 30px; text-align: center; font-size: 2.5em; }
+        .step {
+            background: rgba(20, 30, 50, 0.8);
+            border-left: 4px solid #00ffff;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 8px;
+            box-shadow: 0 0 20px rgba(0, 255, 255, 0.1);
+        }
+        .step-number {
+            display: inline-block;
+            background: #00ffff;
+            color: #000;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            line-height: 40px;
+            text-align: center;
+            font-weight: bold;
+            margin-right: 15px;
+            font-size: 1.2em;
+        }
+        h2 {
+            color: #00ffff;
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+        }
+        .code-block {
+            background: #0a0f1e;
+            border: 1px solid #00ffff;
+            padding: 15px;
+            border-radius: 5px;
+            margin: 15px 0;
+            font-family: 'Courier New', monospace;
+            overflow-x: auto;
+            font-size: 0.9em;
+            line-height: 1.6;
+        }
+        .checklist {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            margin: 15px 0;
+        }
+        .check-item {
+            display: flex;
+            align-items: center;
+            padding: 10px;
+            background: rgba(0, 255, 255, 0.05);
+            border-radius: 5px;
+        }
+        .check-box {
+            width: 24px;
+            height: 24px;
+            border: 2px solid #00ffff;
+            border-radius: 4px;
+            margin-right: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            color: #00ffff;
+        }
+        .success { color: #4caf50; font-weight: bold; }
+        .warning { color: #ff9800; font-weight: bold; }
+        .error { color: #f44336; font-weight: bold; }
+        .emoji { font-size: 1.5em; margin-right: 8px; }
+        button {
+            background: linear-gradient(135deg, #00ffff, #0088ff);
+            color: #000;
+            border: none;
+            padding: 12px 24px;
+            border-radius: 5px;
+            font-weight: bold;
+            cursor: pointer;
+            margin: 10px 5px 10px 0;
+            font-size: 1em;
+            transition: all 0.3s;
+        }
+        button:hover { transform: translateY(-2px); box-shadow: 0 0 20px rgba(0, 255, 255, 0.5); }
+        .video-section {
+            background: rgba(30, 40, 60, 0.9);
+            padding: 20px;
+            border-radius: 8px;
+            margin: 20px 0;
+            border: 2px solid #00ffff;
+        }
+        .tab-navigator {
+            display: flex;
+            gap: 10px;
+            margin-bottom: 20px;
+            flex-wrap: wrap;
+        }
+        .tab {
+            padding: 10px 20px;
+            background: rgba(0, 255, 255, 0.1);
+            border: 1px solid #00ffff;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: all 0.3s;
+            color: #00ffff;
+        }
+        .tab:hover, .tab.active {
+            background: #00ffff;
+            color: #000;
+        }
+        .tab-content { display: none; }
+        .tab-content.active { display: block; }
+        .grid-2 {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+        @media (max-width: 768px) {
+            .grid-2 { grid-template-columns: 1fr; }
+            h1 { font-size: 1.8em; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1><span class="emoji">📱</span> Teacher_texno Emulator Setup</h1>
+
+        <!-- Quick Start -->
+        <div class="video-section">
+            <h2><span class="emoji">⚡</span> TEZKOR START (3 minut)</h2>
+            <div class="step">
+                <h2><span class="step-number">1</span> Terminal oching</h2>
+                <div class="code-block">
+cd "c:\Users\user\Desktop\vibe code"<br>
+python -m http.server 8000<br>
+<br>
+<span class="success">✅ "Serving HTTP on port 8000" ko'rish kerak</span>
+                </div>
+            </div>
+
+            <div class="step">
+                <h2><span class="step-number">2</span> Chrome browser</h2>
+                <div class="code-block">
+http://localhost:8000
+                </div>
+            </div>
+
+            <div class="step">
+                <h2><span class="step-number">3</span> Mobile emulator</h2>
+                <div class="code-block">
+F12 -> Ctrl+Shift+M -> iPhone 12 Pro tanlang
+                </div>
+            </div>
+
+            <div class="step">
+                <h2><span class="step-number">4</span> Install test</h2>
+                <p><span class="success">✅ Header-da "Qurilmaga O'rnatish" tugmasini bosing</span></p>
+            </div>
+        </div>
+
+        <!-- Detailed Steps -->
+        <h2 style="margin-top: 40px;"><span class="emoji">📋</span> Bosqichma-bosqich yo'riqnoma</h2>
+
+        <div class="tab-navigator">
+            <div class="tab active" onclick="showTab(event, 'server')">Server</div>
+            <div class="tab" onclick="showTab(event, 'browser')">Browser</div>
+            <div class="tab" onclick="showTab(event, 'devtools')">DevTools</div>
+            <div class="tab" onclick="showTab(event, 'test')">Test</div>
+            <div class="tab" onclick="showTab(event, 'fix')">Muammo?</div>
+        </div>
+
+        <div id="server" class="tab-content active">
+            <div class="step">
+                <h2><span class="emoji">🖥️</span> Server Ishga Tushirish</h2>
+                <p>VS Code terminal-da (Ctrl+`) quyidagini yoza:</p>
+                <div class="code-block">
+python -m http.server 8000
+                </div>
+                <p style="margin-top: 15px;">Yoki Python 3 bilan:</p>
+                <div class="code-block">
+python3 -m http.server 8000
+                </div>
+                <p style="margin-top: 15px;">Yoki Node.js bilan:</p>
+                <div class="code-block">
+npx http-server -p 8000
+                </div>
+                <div class="checklist">
+                    <div class="check-item">
+                        <div class="check-box">✓</div>
+                        <span class="success">Server localhost:8000 da ishlavotti!</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="browser" class="tab-content">
+            <div class="step">
+                <h2><span class="emoji">🌐</span> Browser-da Sayt Oching</h2>
+                <div class="code-block">
+1. Google Chrome oching<br>
+2. Addressbar-ga yoza:<br>
+   http://localhost:8000<br>
+3. Enter bosing
+                </div>
+                <div class="checklist">
+                    <div class="check-item">
+                        <div class="check-box">✓</div>
+                        <span>Logo rasm ko'rinib turadimi?</span>
+                    </div>
+                    <div class="check-item">
+                        <div class="check-box">✓</div>
+                        <span>Yashil "Qurilmaga O'rnatish" tugmasi?</span>
+                    </div>
+                    <div class="check-item">
+                        <div class="check-box">✓</div>
+                        <span>O'quvchi va O'qituvchi tab-lari?</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="devtools" class="tab-content">
+            <div class="step">
+                <h2><span class="emoji">🔧</span> DevTools Setup</h2>
+                <div class="code-block">
+1. F12 bosing (DevTools oching)<br>
+2. Ctrl+Shift+M bosing (Mobile mode)<br>
+3. Device: iPhone 12 Pro tanlang<br>
+4. Application tab-ni acha:<br>
+   Tab-lar: Elements | Console | Sources | ...<br>
+   ">>" bosib ko'proq tab-lar ko'ring<br>
+   "Application" tab-ni click qiling
+                </div>
+            </div>
+
+            <div class="step">
+                <h2><span class="emoji">📊</span> Tekshiravchi</h2>
+                <h3 style="color: #ffeb3b; margin: 15px 0;">Application -> Manifest</h3>
+                <div class="checklist">
+                    <div class="check-item">
+                        <div class="check-box">✓</div>
+                        <span>name: "Teacher_texno"</span>
+                    </div>
+                    <div class="check-item">
+                        <div class="check-box">✓</div>
+                        <span>display: "standalone"</span>
+                    </div>
+                    <div class="check-item">
+                        <div class="check-box">✓</div>
+                        <span>icons: [PNG rasm]</span>
+                    </div>
+                </div>
+
+                <h3 style="color: #ffeb3b; margin: 15px 0;">Application -> Service Workers</h3>
+                <div class="checklist">
+                    <div class="check-item">
+                        <div class="check-box">✓</div>
+                        <span>Status: "activated and running"</span>
+                    </div>
+                </div>
+
+                <h3 style="color: #ffeb3b; margin: 15px 0;">Console</h3>
+                <div class="code-block">
+Qidiring: "Service Worker registered successfully"
+                </div>
+            </div>
+        </div>
+
+        <div id="test" class="tab-content">
+            <div class="step">
+                <h2><span class="emoji">🎯</span> PWA Install Test</h2>
+                <p style="margin-bottom: 15px;"><strong>Header-da yashil tugmasini qidiring:</strong></p>
+                <div class="code-block" style="background: #00ff0010; border-color: #00ff00;">
+[📥 Qurilmaga O'rnatish]  <- BU TUGMANI BOSING
+                </div>
+
+                <div class="checklist" style="margin-top: 20px;">
+                    <div class="check-item">
+                        <div class="check-box">1</div>
+                        <span>Tugmasini click qiling</span>
+                    </div>
+                    <div class="check-item">
+                        <div class="check-box">2</div>
+                        <span>Dialog kelib chiqarmi?</span>
+                    </div>
+                    <div class="check-item">
+                        <div class="check-box">3</div>
+                        <span>"Install" deb tasdiqlang</span>
+                    </div>
+                    <div class="check-item">
+                        <div class="check-box">4</div>
+                        <span>Success message?</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="step">
+                <h2><span class="emoji">📴</span> Offline Test</h2>
+                <div class="code-block">
+1. DevTools -> Network tab<br>
+2. "Offline" checkbox - ON qiling<br>
+3. F5 (refresh)<br>
+4. Sayt ishlayapti?
+                </div>
+            </div>
+        </div>
+
+        <div id="fix" class="tab-content">
+            <div class="step">
+                <h2><span class="emoji">❌</span> Kichik muammolar</h2>
+
+                <h3 style="color: #ff9800; margin: 15px 0;">Install tugmasi ko'rinmaydi</h3>
+                <div class="code-block">
+Ctrl+Shift+F5 (Hard refresh)<br>
+Yoki:<br>
+DevTools -> Application -> Clear Storage<br>
+F5 (refresh)
+                </div>
+
+                <h3 style="color: #ff9800; margin: 15px 0;">Service Worker kelmadi</h3>
+                <div class="code-block">
+1. F12 -> Console<br>
+2. Red xatolarni o'qing<br>
+3. Ctrl+Shift+F5 (hard refresh)<br>
+4. F5 (refresh)
+                </div>
+
+                <h3 style="color: #ff9800; margin: 15px 0;">Hech narsa o'zgarishmadi</h3>
+                <div class="code-block">
+1. Browser cache clear:<br>
+   Ctrl+Shift+Delete<br>
+2. Incognito mode test:<br>
+   Ctrl+Shift+N<br>
+   http://localhost:8000 yoza
+                </div>
+            </div>
+        </div>
+
+        <hr style="border: 1px solid #00ffff; margin: 40px 0;">
+
+        <div class="step" style="background: rgba(76, 175, 80, 0.1); border-left-color: #4caf50;">
+            <h2 style="color: #4caf50;"><span class="emoji">✅</span> SUCCESS!</h2>
+            <p>Agar barcha test-lar ✅ bo'lsa, ilova production-ga tayyor!</p>
+            <div class="code-block" style="border-color: #4caf50; color: #4caf50;">
+✅ Mobile responsive<br>
+✅ PWA install works<br>
+✅ Service Worker active<br>
+✅ Offline mode works<br>
+✅ Logo ko'rinib turadi<br>
+<br>
+🎉 CONGRATULATIONS! 🎉
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function showTab(evt, tabName) {
+            var i, tabcontent, tablinks;
+            tabcontent = document.getElementsByClassName("tab-content");
+            for (i = 0; i < tabcontent.length; i++) {
+                tabcontent[i].classList.remove("active");
+            }
+            tablinks = document.getElementsByClassName("tab");
+            for (i = 0; i < tablinks.length; i++) {
+                tablinks[i].classList.remove("active");
+            }
+            document.getElementById(tabName).classList.add("active");
+            evt.currentTarget.classList.add("active");
+        }
+    </script>
+</body>
+</html>

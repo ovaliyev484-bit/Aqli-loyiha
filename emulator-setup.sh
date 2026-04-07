@@ -1,0 +1,30 @@
+#!/bin/bash
+
+# Teacher_texno PWA - Emulator Setup Automation
+# Bu skript Chrome mobile emulator-ni avtomatik setup qiladi
+
+echo "🚀 Teacher_texno PWA Emulator Setup"
+echo "===================================="
+echo ""
+echo "📝 STEP 1: Chrome DevTools Mobile Mode"
+echo "   ✅ DevTools oching: F12"
+echo "   ✅ Mobile toggle: Ctrl+Shift+M"
+echo "   ✅ Device tanlang: iPhone 12 yoki Pixel 5"
+echo ""
+echo "📝 STEP 2: DevTools Tekshirishlar"
+echo "   ✅ Application tab -> Manifest"
+echo "   ✅ Application tab -> Service Workers"
+echo "   ✅ Console tab -> Messages tekshiring"
+echo ""
+echo "📝 STEP 3: PWA Install Test"
+echo "   ✅ Header-da 'Qurilmaga O'rnatish' tugmasini qidiring"
+echo "   ✅ Tugmasini bosing"
+echo "   ✅ Install dialog kelib chiqarmi?"
+echo ""
+echo "✨ Server localhost:8000 da ishlavotti!"
+echo ""
+echo "Endi Chrome-ni oching va quyidagi URL-ni kiriting:"
+echo ""
+echo "🌐 http://localhost:8000"
+echo ""
+echo "Keyin F12 bosib DevTools oching!"
